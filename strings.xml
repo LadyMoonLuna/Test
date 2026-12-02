@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Token Hunter 1810</string>
+    <string name="accessibility_description">Lê o número da chave e aciona Gerar outra chave até encontrar 1810.</string>
+</resources>

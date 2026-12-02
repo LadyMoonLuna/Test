@@ -1,0 +1,28 @@
+TOKEN HUNTER 1810 — projeto Android
+
+O que faz
+- Usa o Serviço de Acessibilidade do Android para procurar o texto de quatro dígitos e o botão “Gerar outra chave”.
+- Se encontrar exatamente 1810, desarma a busca e não clica novamente.
+- Caso contrário, toca no botão em intervalos controlados.
+
+IMPORTANTE — limitações
+1. Este projeto é um ponto de partida funcional para telas cujo número e botão estejam expostos na árvore de acessibilidade do Android (texto selecionável/legível pelo serviço).
+2. Se o aplicativo original desenhar o número ou o botão como imagem/canvas, sem expor esses elementos à acessibilidade, esta versão não conseguirá reconhecê-los. Nesse caso será necessário acrescentar captura de tela + OCR, com autorização adicional.
+3. O app não foi testado contra o aplicativo original porque o pacote/nome do aplicativo e sua árvore de acessibilidade não foram fornecidos. Teste primeiro observando se o serviço consegue ler os elementos; não use em contas/sistemas de terceiros sem autorização.
+4. A automação depende de o Android manter o serviço ativo e de a tela original estar aberta/desbloqueada.
+
+Como gerar o APK
+- Abra a pasta TokenHunter1810 no Android Studio (versão compatível com Android Gradle Plugin 8.7.3).
+- Aguarde a sincronização do Gradle.
+- Use Build > Build Bundle(s) / APK(s) > Build APK(s).
+- O APK de depuração ficará em app/build/outputs/apk/debug/app-debug.apk.
+
+Como usar
+1. Instale o APK.
+2. Abra Token Hunter 1810 e toque em “Ativar acessibilidade”.
+3. Ative Token Hunter 1810 na lista de serviços de acessibilidade e confirme.
+4. Volte ao Token Hunter 1810 e toque em “Iniciar busca”.
+5. Abra a tela original “Chave do nome de usuário”.
+6. Para interromper manualmente, volte ao Token Hunter 1810 e toque em “Parar busca”.
+
+Alvo: 1810

@@ -1,0 +1,17 @@
+TOKEN HUNTER 1810 — GERAR APK PELO CELULAR
+
+1. No navegador do celular, entre em https://github.com e faça login.
+2. Toque no + e escolha New repository.
+3. Nome: TokenHunter1810. Marque Public ou Private e crie o repositório.
+4. No repositório, use Add file > Upload files.
+5. Extraia este ZIP no celular antes de enviar. Envie o CONTEÚDO da pasta TokenHunter1810 (incluindo a pasta oculta .github) para a raiz do repositório. Não envie a pasta externa como uma pasta adicional.
+6. Faça Commit changes.
+7. Abra a aba Actions do repositório.
+8. Escolha “Build Token Hunter 1810 APK” e toque em Run workflow se a execução não iniciar sozinha.
+9. Aguarde a execução ficar verde. Abra a execução concluída e, em Artifacts, baixe TokenHunter1810-debug-apk.
+10. Extraia o arquivo baixado e instale app-debug.apk no Android. Talvez seja necessário permitir a instalação pelo navegador/gerenciador de arquivos.
+
+IMPORTANTE SOBRE O FUNCIONAMENTO:
+Esta versão inicial usa a árvore de acessibilidade do Android para localizar o texto do número e o botão “Gerar outra chave”. Ela ainda NÃO tem OCR por imagem. Se a tela original desenhar o número ou botão como imagem/canvas e não expuser esses elementos à acessibilidade, a automação não conseguirá identificá-los; será necessário adicionar OCR e testar com o aplicativo original.
+
+Para usar: abra Token Hunter 1810, ative o serviço em Configurações > Acessibilidade, volte ao Token Hunter, toque em Iniciar busca e então abra a tela original da chave. Use “Parar busca” para interromper manualmente.
